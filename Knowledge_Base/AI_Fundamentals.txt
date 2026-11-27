@@ -1,0 +1,42 @@
+
+TOPIC: Artificial Intelligence Fundamentals
+
+1. What is Artificial Intelligence (AI)?
+
+Artificial Intelligence is a field of computer science that focuses on developing systems that can perform tasks that normally require human intelligence, such as learning, reasoning, problem-solving, and understanding language.
+
+2. What is Machine Learning (ML)?
+
+Machine Learning is a branch of Artificial Intelligence that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task.
+
+3. What is Deep Learning (DL)?
+
+Deep Learning is a subset of Machine Learning that uses multi-layered neural networks to learn complex patterns from large amounts of data.
+
+4. What are Neural Networks?
+
+Neural Networks are computational models inspired by the structure of the human brain. They consist of interconnected units called neurons that process information and learn patterns from data.
+
+5. What are the Applications of AI?
+
+- Healthcare
+- Robotics
+- Computer Vision
+- Natural Language Processing
+- Autonomous Vehicles
+- Recommendation Systems
+
+6. What is the Difference Between AI, ML, and DL?
+
+AI is the broad field of creating intelligent systems.
+
+ML is a subset of AI that learns from data.
+
+DL is a subset of ML that uses deep neural networks.
+
+7. What are the Limitations of AI?
+
+- AI depends on the quality of available data.
+- AI systems can produce incorrect results.
+- Some AI models require significant computational resources.
+- AI systems may reflect biases present in their training data.

@@ -1,0 +1,48 @@
+# TOPIC: Robotics Fundamentals
+
+## 1. What is Robotics?
+Robotics is a field of engineering and technology that focuses on designing, building, programming, and operating robots.
+
+## 2. What is a Robot?
+A robot is a programmable machine that can perform tasks automatically or with human guidance.
+
+## 3. What are the Main Components of a Robot?
+
+- **Sensors:** Collect information from the environment.
+- **Actuators:** Produce movement or physical actions.
+- **Controller:** Processes information and controls the robot.
+- **Power Supply:** Provides energy to the robot.
+- **End Effector:** Performs a task, such as gripping or picking up objects.
+
+## 4. What is an Autonomous Robot?
+An autonomous robot can perform tasks and make decisions with limited or no direct human control.
+
+## 5. What is Robot Perception?
+Robot Perception is the ability of a robot to collect and interpret information about its surroundings using sensors.
+
+## 6. What are Common Types of Robots?
+
+- Industrial Robots
+- Mobile Robots
+- Service Robots
+- Medical Robots
+- Humanoid Robots
+- Agricultural Robots
+
+## 7. What is Robot Navigation?
+Robot Navigation is the process of determining a robot's position and planning how it moves toward a destination.
+
+## 8. What is Obstacle Avoidance?
+Obstacle Avoidance allows a robot to detect objects in its path and choose a safe way to move around them.
+
+## 9. What is Human-Robot Interaction (HRI)?
+Human-Robot Interaction studies how humans and robots communicate and work together.
+
+## 10. What are Applications of Robotics?
+
+- Manufacturing
+- Healthcare
+- Agriculture
+- Space Exploration
+- Search and Rescue
+- Transportation

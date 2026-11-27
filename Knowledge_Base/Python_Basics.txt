@@ -1,0 +1,72 @@
+# TOPIC: Python Programming Fundamentals
+
+## 1. What is Python?
+Python is a high-level, interpreted programming language known for its simple syntax and readability.
+
+## 2. Why is Python Used in Artificial Intelligence?
+Python is widely used in AI because it is easy to learn and provides many libraries for Machine Learning, Deep Learning, and Data Analysis.
+
+## 3. What are Variables?
+Variables are names used to store data values in a program.
+
+Example:
+```python
+name = "Sara"
+age = 20
+```
+
+## 4. What are the Main Data Types in Python?
+
+- **Integer (int):** Whole numbers, such as 10.
+- **Float:** Decimal numbers, such as 3.5.
+- **String (str):** Text, such as "Hello".
+- **Boolean (bool):** True or False.
+- **List:** An ordered collection of items.
+
+## 5. What are Conditional Statements?
+Conditional statements allow a program to make decisions using conditions such as if, elif, and else.
+
+Example:
+```python
+age = 18
+if age >= 18:
+    print("Adult")
+else:
+    print("Under 18")
+```
+
+## 6. What are Loops?
+Loops are used to repeat a block of code multiple times.
+
+Python has two common loops:
+- For loop
+- While loop
+
+## 7. What is a Function?
+A function is a reusable block of code that performs a specific task.
+
+Example:
+```python
+def greet():
+    print("Hello")
+```
+
+## 8. What are Python Libraries?
+Libraries are collections of pre-written code that help programmers perform specific tasks.
+
+## 9. What are Common Python Libraries Used in AI?
+
+- NumPy: Numerical computing.
+- Pandas: Data analysis and manipulation.
+- Matplotlib: Data visualization.
+- Scikit-learn: Machine Learning.
+- TensorFlow: Deep Learning.
+- PyTorch: Deep Learning.
+
+## 10. What is an Error in Programming?
+An error is a problem in a program that may prevent it from running correctly.
+
+Common types include:
+- Syntax Errors
+- Runtime Errors
+- Logical Errors

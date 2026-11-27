@@ -1,0 +1,47 @@
+# TOPIC: Machine Learning Fundamentals
+
+## 1. What is Machine Learning?
+Machine Learning is a branch of Artificial Intelligence that allows computers to learn patterns from data and make predictions or decisions.
+
+## 2. What are the Main Types of Machine Learning?
+
+- **Supervised Learning:** Learning from labeled data.
+- **Unsupervised Learning:** Finding patterns in unlabeled data.
+- **Reinforcement Learning:** Learning through rewards and penalties.
+
+## 3. What is Supervised Learning?
+Supervised Learning uses labeled data, where each input has a known correct output.
+
+## 4. What is Unsupervised Learning?
+Unsupervised Learning works with data that has no labels and tries to discover hidden patterns or groups.
+
+## 5. What is Reinforcement Learning?
+Reinforcement Learning is a type of learning where an agent learns by interacting with an environment and receiving rewards or penalties.
+
+## 6. What is a Dataset?
+A Dataset is a collection of data used to train, validate, or test a Machine Learning model.
+
+## 7. What is Model Training?
+Model Training is the process of teaching a Machine Learning model using data so it can learn patterns.
+
+## 8. What is Model Evaluation?
+Model Evaluation measures how well a trained model performs using evaluation metrics.
+
+## 9. What are Common Machine Learning Algorithms?
+
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- K-Nearest Neighbors (KNN)
+- Support Vector Machines (SVM)
+- K-Means Clustering
+
+## 10. What are Applications of Machine Learning?
+
+- Email Spam Detection
+- Medical Diagnosis Support
+- Fraud Detection
+- Recommendation Systems
+- Predictive Maintenance
+- Image Classification

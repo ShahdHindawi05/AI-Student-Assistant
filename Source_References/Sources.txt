@@ -1,0 +1,38 @@
+# AI Student Assistant - Source References
+
+## 1. Python Programming
+Source: Python Official Documentation  
+Website: https://docs.python.org/3/
+
+## 2. Machine Learning
+Source: Scikit-learn Official Documentation  
+Website: https://scikit-learn.org/stable/
+
+## 3. Deep Learning
+Source: TensorFlow Official Documentation  
+Website: https://www.tensorflow.org/learn
+
+## 4. Robotics
+Source: ROS 2 Official Documentation  
+Website: https://docs.ros.org/
+
+## 5. Computer Vision
+Source: Ultralytics Documentation  
+Website: https://docs.ultralytics.com/
+
+## 6. Artificial Intelligence
+Source: IBM - What is Artificial Intelligence?  
+Website: https://www.ibm.com/think/topics/artificial-intelligence
+
+## 7. Local Language Model
+Tool: Ollama  
+Website: https://ollama.com/
+
+Model: Qwen3 4B
+
+## 8. Application Framework
+Tool: Streamlit  
+Website: https://streamlit.io/
+
+## 9. Note
+These references provide educational and technical resources related to the chatbot's development and knowledge topics. They are not necessarily direct sources for every Knowledge Base entry.

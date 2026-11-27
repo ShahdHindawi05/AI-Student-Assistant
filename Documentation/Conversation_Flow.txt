@@ -1,0 +1,35 @@
+# AI Student Assistant - Conversation Flow
+
+## 1. Welcome Message
+The chatbot welcomes the student and introduces its main purpose.
+
+## 2. Receive User Input
+The chatbot receives the student's question through the chat interface.
+
+## 3. Identify the Topic
+The chatbot processes the question and identifies its main topic, such as:
+
+- AI Fundamentals
+- Machine Learning
+- Python Programming
+- Robotics
+- Sensors and Perception
+- Computer Vision
+
+## 4. Search Knowledge Base
+The chatbot uses TF-IDF and Cosine Similarity to search for relevant information in the Knowledge Base.
+
+## 5. Generate Response
+The chatbot uses the Qwen3 4B model through Ollama to generate a clear answer in Arabic or English.
+
+## 6. Display Answer and Source
+The chatbot displays the generated answer and identifies whether the response comes from the Knowledge Base or general AI knowledge.
+
+## 7. Handle Out-of-Scope Questions
+If a question is unrelated to AI or technical topics, the chatbot politely explains its supported domain.
+
+## 8. Conversation Logging
+The chatbot saves user questions, generated answers, and timestamps in a CSV file named `conversation_logs.csv`.
+
+## 9. End of Interaction
+The student can continue asking questions through the chat interface.

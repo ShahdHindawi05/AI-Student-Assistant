@@ -1,0 +1,42 @@
+# TOPIC: Computer Vision Fundamentals
+
+## 1. What is Computer Vision?
+Computer Vision is a field of Artificial Intelligence that enables computers to understand and interpret images and videos.
+
+## 2. What is an Image?
+An image is a visual representation made up of small units called pixels.
+
+## 3. What is a Pixel?
+A pixel is the smallest individual unit of a digital image.
+
+## 4. What is Image Classification?
+Image Classification is the process of assigning a label or category to an entire image.
+
+## 5. What is Object Detection?
+Object Detection identifies objects in an image or video and determines their locations using bounding boxes.
+
+## 6. What is Image Segmentation?
+Image Segmentation divides an image into regions or pixels that belong to specific objects or categories.
+
+## 7. What is Image Processing?
+Image Processing involves modifying or analyzing images to improve their quality or extract useful information.
+
+## 8. What is a Convolutional Neural Network (CNN)?
+A CNN is a type of Deep Learning model commonly used to analyze visual data and recognize patterns in images.
+
+## 9. What are Common Applications of Computer Vision?
+
+- Face Recognition
+- Medical Image Analysis
+- Traffic Sign Detection
+- Autonomous Vehicles
+- Quality Inspection
+- Object Recognition
+
+## 10. What are Common Computer Vision Tasks?
+
+- Image Classification
+- Object Detection
+- Image Segmentation
+- Face Detection
+- Object Tracking

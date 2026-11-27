@@ -1,0 +1,43 @@
+# TOPIC: Sensors and Perception Fundamentals
+
+## 1. What is a Sensor?
+A sensor is a device that detects changes or events in the environment and collects information about them.
+
+## 2. Why are Sensors Important in Robotics?
+Sensors help robots understand their surroundings, detect objects, measure distances, and make decisions.
+
+## 3. What are Common Types of Sensors?
+
+- **Ultrasonic Sensor:** Measures distance using sound waves.
+- **Infrared Sensor:** Detects infrared radiation and nearby objects.
+- **Camera:** Captures images and videos.
+- **LiDAR:** Uses laser light to measure distances and create maps.
+- **GPS:** Provides geographical location.
+- **IMU:** Measures acceleration and rotation.
+
+## 4. What is Computer Perception?
+Computer Perception is the ability of a computer or robot to interpret information collected from sensors.
+
+## 5. What is Sensor Fusion?
+Sensor Fusion combines information from multiple sensors to produce a more reliable understanding of the environment.
+
+## 6. What is an Ultrasonic Sensor?
+An Ultrasonic Sensor uses sound waves to measure the distance between the sensor and an object.
+
+## 7. What is LiDAR?
+LiDAR is a sensing technology that uses laser pulses to measure distances and create detailed representations of surroundings.
+
+## 8. What is an IMU?
+An Inertial Measurement Unit (IMU) is a device that measures acceleration and angular velocity to help estimate movement and orientation.
+
+## 9. What is GPS?
+Global Positioning System (GPS) is a satellite-based system used to estimate geographical location.
+
+## 10. What are Applications of Sensors?
+
+- Robot Navigation
+- Obstacle Detection
+- Autonomous Vehicles
+- Smart Agriculture
+- Environmental Monitoring
+- Industrial Automation
